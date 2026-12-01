@@ -1,0 +1,23 @@
+{
+  "records": 76,
+  "unique_topics": 6,
+  "intent_distribution": {
+    "information_seeking": 43,
+    "assistance_request": 15,
+    "general_query": 12,
+    "polite_request": 6
+  },
+  "sentiment_distribution": {
+    "neutral": 48,
+    "positive_or_neutral": 20,
+    "negative_or_concerned": 8
+  },
+  "dialogue_act_distribution": {
+    "question": 55,
+    "request": 13,
+    "statement": 8
+  },
+  "mean_prompt_word_count": 10.24,
+  "provenance": "synthetic_template",
+  "annotation_method": "heuristic_synthetic"
+}

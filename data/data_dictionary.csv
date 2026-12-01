@@ -1,0 +1,14 @@
+Field,Description,Type
+conversation_id,Unique identifier for each synthetic example,String
+turn_id,Turn number within the example,Integer
+speaker,Role associated with the text field,Categorical
+text,Synthetic human-style prompt,Text
+paired_ai_response,Paired AI-style response,Text
+topic_seed,Topic used when generating the template,Categorical
+source_type,Provenance of the example,Categorical
+intent_label,Heuristic intent annotation,Categorical
+sentiment_label,Heuristic sentiment annotation,Categorical
+dialogue_act_label,Heuristic dialogue-act annotation,Categorical
+topic_label,Topic annotation copied from generation category,Categorical
+word_count,Whitespace-token count of prompt,Integer
+annotation_method,Method used to assign labels,Categorical
